@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Sitoua Consulting</title>
+  <meta name="description" content="Chaque projet commence par une conversation. Écrivez à Sitoua Consulting.">
+  <link rel="icon" href="assets/img/mono-black.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header class="header">
+    <a class="mark" href="index.html" aria-label="Sitoua Consulting — accueil">
+      <img src="assets/img/mono-black.png" alt="Sitoua Consulting">
+    </a>
+    <nav class="nav">
+      <a href="a-propos.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="projets.html">Projets</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-right">
+      <a class="link btn-link" href="contact.html">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+      <span class="lang"><a href="en/contact.html" hreflang="en">EN</a> / <b>FR</b></span>
+      <button class="menu-btn" type="button">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <span class="eyebrow">04 / 04 · Parlons-nous</span>
+      <h1 class="display reveal in" style="font-size:clamp(44px,7.6vw,124px);max-width:15ch">Chaque projet commence par une conversation.</h1>
+      <div class="page-head-row">
+        <span></span>
+        <p class="lead reveal" data-delay="150">Que vous soyez en plein lancement ou en transformation, chaque projet commence par une conversation. Partagez quelques détails dans le formulaire ci-dessous, et nous vous répondrons dans les 48 heures.</p>
+      </div>
+    </section>
+
+    <section class="paths-wrap">
+      <span class="eyebrow">Où en êtes-vous ?</span>
+      <div class="paths">
+        <button class="path" type="button" data-moment="Se lancer">
+          <span class="num">01</span>
+          <span class="path-title">Se lancer</span>
+          <span class="path-desc">Vous bâtissez une marque de zéro et voulez aligner stratégie, identité et récit dès le premier jour.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+        <button class="path" type="button" data-moment="Recommencer">
+          <span class="num">02</span>
+          <span class="path-title">Recommencer</span>
+          <span class="path-desc">Votre entreprise a évolué et votre marque ne vous ressemble plus. Il est temps de vous repositionner.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+        <button class="path" type="button" data-moment="Trouver la clarté">
+          <span class="num">03</span>
+          <span class="path-title">Trouver la clarté</span>
+          <span class="path-desc">Vous avez les éléments, mais pas la direction. Un mandat stratégique ciblé pour y voir clair.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+        <button class="path" type="button" data-moment="Grandir accompagné">
+          <span class="num">04</span>
+          <span class="path-title">Grandir accompagné</span>
+          <span class="path-desc">Un accompagnement continu pour les fondateurs qui veulent un partenaire de marque à leurs côtés.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="split band" id="formulaire">
+      <div>
+        <span class="eyebrow">Parlez-nous de votre projet</span>
+        <p class="h3 form-moment">Se lancer</p>
+      </div>
+      <!-- FORMULAIRE : relié à Formspree -->
+      <form class="form" action="https://formspree.io/f/mrpkpopk" method="POST">
+        <label class="full">Votre moment
+          <select name="moment"><option>Se lancer</option><option>Recommencer</option><option>Trouver la clarté</option><option>Grandir accompagné</option></select>
+        </label>
+        <label>Nom <input name="nom" required></label>
+        <label>Courriel <input name="courriel" type="email" required></label>
+        <label>Marque ou organisation <input name="marque" required></label>
+        <label>Site web ou Instagram <input name="site" required></label>
+        <label class="full">Comment pouvons-nous vous aider ? Donnez-nous les détails. <textarea name="message" rows="5" required></textarea></label>
+        <div class="full form-end">
+          <button class="btn" type="submit">Envoyer ma demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></button>
+          <p class="form-note" role="status"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="split">
+      <span class="eyebrow">Toutes les demandes</span>
+      <div>
+        <a class="h3" href="mailto:info@sitouaconsulting.com">info@sitouaconsulting.com <svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+        <p class="lead" style="margin-top:12px">Vous ne savez pas quel parcours choisir ? Écrivez-nous et nous vous guiderons.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="footer">
+    <p class="display">Pour celles et ceux qui bâtissent avec intention.</p>
+    <div class="footer-row">
+      <img class="mono" src="assets/img/mono-white.png" alt="SC">
+      <div class="footer-contact">
+        <a href="mailto:info@sitouaconsulting.com">info@sitouaconsulting.com</a><br>
+        Montréal, QC, Canada
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Sitoua Consulting</span>
+      <span>Stratégie · Construction de marque · Storytelling</span>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
