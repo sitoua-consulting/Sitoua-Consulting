@@ -108,3 +108,22 @@ if (form) {
     }
   });
 }
+
+// Accueil : les photos changent toutes les 5 secondes
+const slides = document.querySelectorAll('.hero-photo .slide');
+if (slides.length > 1 && !reduce) {
+  let cur = 0;
+  setInterval(() => {
+    slides[cur].classList.remove('on');
+    cur = (cur + 1) % slides.length;
+    slides[cur].classList.add('on');
+  }, 5000);
+}
+
+// Menu mobile : se referme quand on choisit une section
+document.querySelectorAll('.nav a').forEach((a) => a.addEventListener('click', () => {
+  if (nav && nav.classList.contains('open')) {
+    nav.classList.remove('open'); header.classList.remove('menu-open');
+    if (menuBtn) menuBtn.textContent = 'Menu';
+  }
+}));

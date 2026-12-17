@@ -17,33 +17,37 @@
       <img src="assets/img/mono-black.svg" alt="Sitoua Consulting">
     </a>
     <nav class="nav">
-      <a href="a-propos.html">À propos</a>
-      <a href="services.html">Services</a>
-      <a href="projets.html">Projets</a>
-      <a href="contact.html">Contact</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="header-right">
-      <a class="link btn-link" href="contact.html">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+      <a class="link btn-link" href="#contact">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
       <span class="lang"><a href="en/index.html" hreflang="en">EN</a> / <b>FR</b></span>
       <button class="menu-btn" type="button">Menu</button>
     </div>
   </header>
 
-  <main>
+  <main class="one">
     <!-- 1. GRANDE PHOTO (remplacer assets/img/hero.jpg pour la changer) -->
     <section class="hero">
-      <div class="hero-photo"><img src="assets/img/hero.jpg" alt=""></div>
+      <div class="hero-photo">
+        <img class="slide on" src="assets/img/hero-2.jpg" alt="" style="object-position:50% 28%">
+        <img class="slide" src="assets/img/hero-1.jpg" alt="" style="object-position:50% 55%">
+        <img class="slide" src="assets/img/hero-3.jpg" alt="" style="object-position:50% 50%;filter:brightness(.7)">
+      </div>
       <div>
       <div class="hero-text">
-        <h1 class="display reveal in">Pour celles et ceux qui bâtissent avec intention.</h1>
+        <h1 class="display reveal in">Stratégie de marque pour raconter une histoire à la hauteur de votre vision.</h1>
         <div class="hero-row">
-          <p class="lead reveal" data-delay="200">Nous accompagnons les marques indépendantes, les artisans, les créatifs et les organisations à mission par la stratégie, la construction de marque et le storytelling, à un moment décisif : un démarrage ou un nouveau départ, le besoin de clarté, ou une croissance accompagnée en cours de route.</p>
-          <div class="reveal" data-delay="350"><a class="link" href="services.html">Découvrez nos services <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a></div>
+          <p class="lead reveal" data-delay="200">Stratégie de marque et storytelling pour les marques de mode, beauté, hospitalité et culture.</p>
+          <div class="reveal" data-delay="350"><a class="link" href="#services">Découvrez nos services <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a></div>
         </div>
       </div>
       <div class="hero-foot">
-        <span class="eyebrow">Stratégie et branding</span>
-        <a href="#pratique">Découvrir la pratique <svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+        <span></span>
+        <a href="#a-propos">Découvrir la pratique <svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
       </div>
       </div>
     </section>
@@ -62,33 +66,201 @@
 
 
     <!-- 4. LES QUATRE MOMENTS -->
-    <section class="moments" id="pratique">
-      <div class="moments-head">
-        <span class="eyebrow">Votre moment</span>
-        <h2 class="h2 reveal">Une pratique qui part de où vous en êtes.</h2>
-      </div>
-      <a class="moment-row" href="services.html#diagnostic">
-        <span class="num">01</span><span class="title">Diagnostic</span>
-        <span class="desc">Quelque chose cloche, sans qu'on sache quoi.</span><span class="arrow"><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M7 2.5 10.5 6 7 9.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
-      </a>
-      <a class="moment-row" href="services.html#fondations">
-        <span class="num">02</span><span class="title">Fondations</span>
-        <span class="desc">Un démarrage, ou un nouveau départ.</span><span class="arrow"><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M7 2.5 10.5 6 7 9.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
-      </a>
-      <a class="moment-row" href="services.html#expression">
-        <span class="num">03</span><span class="title">Expression</span>
-        <span class="desc">Clair sur qui vous êtes, mais le message ne passe pas.</span><span class="arrow"><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M7 2.5 10.5 6 7 9.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
-      </a>
-      <a class="moment-row" href="services.html#partenariat">
-        <span class="num">04</span><span class="title">Partenariat</span>
-        <span class="desc">Un accompagnement en cours de route.</span><span class="arrow"><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M7 2.5 10.5 6 7 9.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
-      </a>
+    
+    <div class="one-sec" id="a-propos">
+    <section class="page-head">
+      <span class="eyebrow">01 / 04</span>
+      <h2 class="display reveal">À propos</h2>
     </section>
+
+    <section class="split">
+      <h2 class="h3">Sara Itoua<br>Fondatrice &amp; Consultante</h2>
+      <div class="big-text">
+        <p class="reveal">Sitoua Consulting est dirigée par Sara Itoua, spécialiste en marketing issue de la mode, des médias et de la culture (Pierre Balmain, Tristan, ARCHIVES Magazine). Selon les besoins de chaque projet, elle s'entoure de collaborateurs de confiance, des designers aux photographes.</p>
+      </div>
+    </section>
+
+    <section class="split">
+      <h2 class="h2">La solution qu'on apporte</h2>
+      <div class="big-text">
+        <p class="reveal">Beaucoup de marques finissent par parler un langage qui n'est pas le leur. Influencée par les tendances, la concurrence et tout ce qui l'entoure, leur voix dérive peu à peu, jusqu'à ressembler à celle de tout le monde. La culture devrait nourrir une marque, pas la remplacer, et le vrai défi est de rester à l'écoute du monde qui vous entoure tout en gardant une voix qui n'appartient qu'à vous.</p>
+        <p class="reveal">Sitoua Consulting aide les organisations à mission, les marques indépendantes et les créatifs à révéler leurs racines, à sélectionner leurs références et à lire la culture qui les entoure, puis à traduire le tout en une voix, une direction et un processus clairs. Le résultat : une marque qui se présente avec cohérence, parle dans un langage qui lui ressemble et repose sur des choix créatifs qui ont chacun leur raison d'être.</p>
+      </div>
+    </section>
+      </div>
+
+    <div class="one-sec" id="services">
+    <!-- TITRE -->
+    <section class="page-head">
+      <span class="eyebrow">02 / 04</span>
+      <h2 class="display reveal">Services</h2>
+      <div class="page-head-row">
+        <p class="lead reveal" data-delay="100">Nous aidons les marques indépendantes, les artisans, les créatifs et les organisations à mission à trouver et à exprimer leur point de vue distinctif, par la stratégie, la création d'univers de marque et la stratégie de contenu.</p>
+        <p class="lead reveal" data-delay="250">Chaque projet commence par comprendre où en est votre marque. À partir de là, nous bâtissons une portée de travail adaptée à votre moment et à vos objectifs.</p>
+      </div>
+    </section>
+
+    <div class="cta-bar">
+      <p>Tout commence par une conversation.</p>
+      <a class="btn" href="#contact">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+    </div>
+
+    <!-- LES QUATRE MOMENTS : chaque carte reste en place et la suivante glisse par-dessus -->
+    <section class="stack">
+
+      <article class="card" id="diagnostic" style="--i:0">
+        <div class="card-text">
+          <div>
+            <span class="eyebrow">Diagnostic</span>
+            <h2 class="h2">Quelque chose cloche, sans qu'on sache quoi.</h2>
+            <p class="lead">Avant d'investir dans une refonte, un site web ou une campagne, nous posons un regard clair sur l'état de votre marque, de ses racines à la façon dont elle se présente aujourd'hui, pour que vous sachiez exactement où concentrer vos efforts.</p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:end;gap:20px">
+            <a class="link" href="#contact">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+            <span class="card-num">01</span>
+          </div>
+        </div>
+        <div class="card-img"><img src="assets/img/service-01.jpg" alt=""></div>
+      </article>
+
+      <article class="card" id="fondations" style="--i:1">
+        <div class="card-text">
+          <div>
+            <span class="eyebrow">Fondations</span>
+            <h2 class="h2">Un démarrage, ou un nouveau départ.</h2>
+            <p class="lead">Que vous lanciez votre projet ou que votre image ne vous ressemble plus, nous vous aidons à définir qui est votre marque, ce qu'elle représente et à qui elle s'adresse, en nous appuyant sur votre histoire et la culture qui vous entoure.</p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:end;gap:20px">
+            <a class="link" href="#contact">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+            <span class="card-num">02</span>
+          </div>
+        </div>
+        <div class="card-img"><img src="assets/img/service-02.jpg" alt=""></div>
+      </article>
+
+      <article class="card" id="expression" style="--i:2">
+        <div class="card-text">
+          <div>
+            <span class="eyebrow">Expression</span>
+            <h2 class="h2">Clair sur qui vous êtes, mais le message ne passe pas.</h2>
+            <p class="lead">Nous donnons vie à votre marque partout où elle se présente, dans un langage que votre public reconnaît, en alliant une stratégie claire et un design réfléchi.</p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:end;gap:20px">
+            <a class="link" href="#contact">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+            <span class="card-num">03</span>
+          </div>
+        </div>
+        <div class="card-img"><img src="assets/img/service-03.jpg" alt="" style="object-position:50% 92%"></div>
+      </article>
+
+      <article class="card" id="partenariat" style="--i:3">
+        <div class="card-text">
+          <div>
+            <span class="eyebrow">Partenariat</span>
+            <h2 class="h2">Un accompagnement en cours de route.</h2>
+            <p class="lead">À mesure que vous grandissez, nous restons à vos côtés avec une direction stratégique et créative continue, pour que chaque décision reste fidèle à qui vous êtes.</p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:end;gap:20px">
+            <a class="link" href="#contact">Démarrer une demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
+            <span class="card-num">04</span>
+          </div>
+        </div>
+        <div class="card-img"><img src="assets/img/service-04.jpg" alt="" style="object-position:50% 38%"></div>
+      </article>
+
+    </section>
+      </div>
+
+    <div class="one-sec" id="projets">
+    <section class="page-head">
+      <span class="eyebrow">03 / 04</span>
+      <h2 class="display reveal">Projets</h2>
+    </section>
+
+    <section class="split">
+      <h2 class="h2">Tous nos projets sont en cours.</h2>
+      <div class="big-text">
+        <p class="reveal">Un portfolio de notre travail est disponible sur demande.</p>
+        <p class="reveal" style="margin-top:28px"><a class="link" href="#contact">Demander le portfolio <svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></p>
+      </div>
+    </section>
+      </div>
+
+    <div class="one-sec" id="contact">
+    <section class="page-head">
+      <span class="eyebrow">04 / 04 · Parlons-nous</span>
+      <h2 class="display reveal" style="font-size:clamp(44px,7.6vw,124px);max-width:15ch">Chaque projet commence par une conversation.</h2>
+      <div class="page-head-row">
+        <span></span>
+        <p class="lead reveal" data-delay="150">Que vous soyez en plein lancement ou en transformation, chaque projet commence par une conversation. Partagez quelques détails dans le formulaire ci-dessous, et nous vous répondrons dans les 48 heures.</p>
+      </div>
+    </section>
+
+    <section class="paths-wrap">
+      <span class="eyebrow">Où en êtes-vous ?</span>
+      <div class="paths">
+        <button class="path" type="button" data-moment="Se lancer">
+          <span class="num">01</span>
+          <span class="path-title">Se lancer</span>
+          <span class="path-desc">Vous bâtissez une marque de zéro et voulez aligner stratégie, identité et récit dès le premier jour.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+        <button class="path" type="button" data-moment="Recommencer">
+          <span class="num">02</span>
+          <span class="path-title">Recommencer</span>
+          <span class="path-desc">Votre entreprise a évolué et votre marque ne vous ressemble plus. Il est temps de vous repositionner.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+        <button class="path" type="button" data-moment="Trouver la clarté">
+          <span class="num">03</span>
+          <span class="path-title">Trouver la clarté</span>
+          <span class="path-desc">Vous avez les éléments, mais pas la direction. Un mandat stratégique ciblé pour y voir clair.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+        <button class="path" type="button" data-moment="Grandir accompagné">
+          <span class="num">04</span>
+          <span class="path-title">Grandir accompagné</span>
+          <span class="path-desc">Un accompagnement continu pour les fondateurs qui veulent un partenaire de marque à leurs côtés.</span>
+          <span class="path-foot">Choisir ce parcours <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2.5 7 6 10.5 9.5 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="split band" id="formulaire">
+      <div>
+        <span class="eyebrow">Parlez-nous de votre projet</span>
+        <p class="h3 form-moment">Se lancer</p>
+      </div>
+      <!-- FORMULAIRE : relié à Formspree -->
+      <form class="form" action="https://formspree.io/f/mrpkpopk" method="POST">
+        <label class="full">Votre moment
+          <select name="moment"><option>Se lancer</option><option>Recommencer</option><option>Trouver la clarté</option><option>Grandir accompagné</option></select>
+        </label>
+        <label>Nom <input name="nom" required></label>
+        <label>Courriel <input name="courriel" type="email" required></label>
+        <label>Marque ou organisation <input name="marque" required></label>
+        <label>Site web ou Instagram <input name="site" required></label>
+        <label class="full">Comment pouvons-nous vous aider ? Donnez-nous les détails. <textarea name="message" rows="5" required></textarea></label>
+        <div class="full form-end">
+          <button class="btn" type="submit">Envoyer ma demande <span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></button>
+          <p class="form-note" role="status"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="split">
+      <span class="eyebrow">Toutes les demandes</span>
+      <div>
+        <a class="h3" href="mailto:info@sitouaconsulting.com">info@sitouaconsulting.com <svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+        <p class="lead" style="margin-top:12px">Vous ne savez pas quel parcours choisir ? Écrivez-nous et nous vous guiderons.</p>
+      </div>
+    </section>
+      </div>
   </main>
 
   <!-- PIED DE PAGE -->
   <footer class="footer">
-    <p class="display">Pour celles et ceux qui bâtissent avec intention.</p>
+    <p class="display">Stratégie de marque pour raconter une histoire à la hauteur de votre vision.</p>
     <div class="footer-row">
       <img class="mono" src="assets/img/mono-white.svg" alt="SC">
       <div class="footer-contact">
